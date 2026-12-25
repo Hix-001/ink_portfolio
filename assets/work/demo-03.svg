@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#e84f30"/>
+  <!-- browser bar -->
+  <rect width="960" height="48" fill="#c94025"/>
+  <line x1="0" y1="48" x2="960" y2="48" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="28" cy="24" r="6" fill="#f6f2e9" opacity="0.85"/>
+  <circle cx="50" cy="24" r="6" fill="#f6f2e9" opacity="0.55"/>
+  <circle cx="72" cy="24" r="6" fill="#f6f2e9" opacity="0.35"/>
+  <rect x="120" y="15" width="220" height="18" rx="9" fill="#ffffff" opacity="0.18"/>
+  <!-- logo bar -->
+  <polygon points="88,92 104,120 72,120" fill="#f6f2e9"/>
+  <rect x="116" y="102" width="76" height="14" rx="7" fill="#f6f2e9"/>
+  <rect x="720" y="104" width="46" height="10" rx="5" fill="#f6f2e9" opacity="0.6"/>
+  <rect x="782" y="104" width="46" height="10" rx="5" fill="#f6f2e9" opacity="0.6"/>
+  <rect x="844" y="104" width="42" height="10" rx="5" fill="#16161a" opacity="0.6"/>
+  <!-- headline bars -->
+  <rect x="76" y="214" width="390" height="38" rx="19" fill="#f6f2e9"/>
+  <rect x="76" y="270" width="300" height="38" rx="19" fill="#f6f2e9"/>
+  <rect x="76" y="326" width="230" height="38" rx="19" fill="#16161a" opacity="0.24"/>
+  <!-- subtext -->
+  <rect x="76" y="394" width="280" height="12" rx="6" fill="#f6f2e9" opacity="0.72"/>
+  <rect x="76" y="418" width="210" height="12" rx="6" fill="#f6f2e9" opacity="0.48"/>
+  <!-- button -->
+  <rect x="76" y="462" width="168" height="48" rx="24" fill="#16161a"/>
+  <rect x="110" y="480" width="100" height="12" rx="6" fill="#f6f2e9"/>
+  <!-- playful stacked pill & wave shape on right -->
+  <rect x="572" y="198" width="268" height="284" rx="134" fill="#f6f2e9" transform="rotate(8 706 340)"/>
+  <circle cx="706" cy="296" r="68" fill="#1b2560"/>
+  <circle cx="746" cy="398" r="42" fill="#f0c954"/>
+  <path d="M582 356 Q650 326 690 364 T790 350" fill="none" stroke="#e84f30" stroke-width="14" stroke-linecap="round"/>
+</svg>

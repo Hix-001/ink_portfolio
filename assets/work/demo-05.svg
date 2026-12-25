@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#f0c954"/>
+  <!-- browser bar -->
+  <rect width="960" height="48" fill="#e0b538"/>
+  <line x1="0" y1="48" x2="960" y2="48" stroke="#16161a" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="28" cy="24" r="6" fill="#16161a" opacity="0.72"/>
+  <circle cx="50" cy="24" r="6" fill="#16161a" opacity="0.4"/>
+  <circle cx="72" cy="24" r="6" fill="#16161a" opacity="0.22"/>
+  <rect x="120" y="15" width="250" height="18" rx="9" fill="#16161a" opacity="0.1"/>
+  <!-- logo bar -->
+  <rect x="76" y="96" width="28" height="28" rx="14" fill="#16161a"/>
+  <rect x="116" y="103" width="84" height="14" rx="7" fill="#16161a"/>
+  <rect x="708" y="105" width="52" height="10" rx="5" fill="#16161a" opacity="0.45"/>
+  <rect x="776" y="105" width="52" height="10" rx="5" fill="#16161a" opacity="0.45"/>
+  <rect x="844" y="105" width="42" height="10" rx="5" fill="#16161a" opacity="0.7"/>
+  <!-- headline bars -->
+  <rect x="76" y="218" width="380" height="36" rx="18" fill="#16161a"/>
+  <rect x="76" y="272" width="290" height="36" rx="18" fill="#16161a"/>
+  <rect x="76" y="326" width="220" height="36" rx="18" fill="#1b2560"/>
+  <!-- subtext -->
+  <rect x="76" y="394" width="294" height="12" rx="6" fill="#16161a" opacity="0.5"/>
+  <rect x="76" y="418" width="224" height="12" rx="6" fill="#16161a" opacity="0.3"/>
+  <!-- button -->
+  <rect x="76" y="462" width="170" height="48" rx="24" fill="#1b2560"/>
+  <rect x="112" y="480" width="98" height="12" rx="6" fill="#f6f2e9"/>
+  <!-- playful rounded square star/burst on right -->
+  <rect x="580" y="210" width="248" height="248" rx="56" fill="#16161a" transform="rotate(14 704 334)"/>
+  <rect x="610" y="240" width="188" height="188" rx="94" fill="#f6f2e9"/>
+  <path d="M704 268 L724 316 L776 320 L736 354 L748 406 L704 378 L660 406 L672 354 L632 320 L684 316 Z" fill="#ff5a36"/>
+</svg>

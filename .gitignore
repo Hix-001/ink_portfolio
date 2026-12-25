@@ -1,0 +1,10 @@
+# Working sprite sheets & calibration previews (not needed for deployment)
+assets/props/_sheet.png
+assets/props/_sheet-white.png
+assets/props/_contact-sheet.png
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

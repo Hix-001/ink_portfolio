@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#4f6d5c"/>
+  <defs>
+    <pattern id="d4" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1.1" fill="#f6f2e9" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect y="48" width="960" height="552" fill="url(#d4)"/>
+  <!-- browser bar -->
+  <rect width="960" height="48" fill="#3f584a"/>
+  <line x1="0" y1="48" x2="960" y2="48" stroke="#f6f2e9" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5a36" opacity="0.8"/>
+  <circle cx="50" cy="24" r="6" fill="#f0c954" opacity="0.8"/>
+  <circle cx="72" cy="24" r="6" fill="#f6f2e9" opacity="0.7"/>
+  <rect x="120" y="15" width="230" height="18" rx="9" fill="#f6f2e9" opacity="0.12"/>
+  <!-- logo bar -->
+  <circle cx="88" cy="108" r="14" fill="none" stroke="#f6f2e9" stroke-width="4"/>
+  <rect x="114" y="102" width="96" height="14" rx="7" fill="#f6f2e9"/>
+  <rect x="708" y="104" width="50" height="10" rx="5" fill="#f6f2e9" opacity="0.5"/>
+  <rect x="774" y="104" width="50" height="10" rx="5" fill="#f6f2e9" opacity="0.5"/>
+  <rect x="840" y="104" width="44" height="10" rx="5" fill="#f6f2e9" opacity="0.5"/>
+  <!-- headline bars -->
+  <rect x="76" y="216" width="330" height="36" rx="18" fill="#f6f2e9"/>
+  <rect x="76" y="270" width="390" height="36" rx="18" fill="#f6f2e9"/>
+  <rect x="76" y="324" width="190" height="36" rx="18" fill="#f0c954"/>
+  <!-- subtext -->
+  <rect x="76" y="392" width="286" height="12" rx="6" fill="#f6f2e9" opacity="0.55"/>
+  <rect x="76" y="416" width="218" height="12" rx="6" fill="#f6f2e9" opacity="0.35"/>
+  <!-- button -->
+  <rect x="76" y="460" width="166" height="48" rx="24" fill="#f6f2e9"/>
+  <rect x="110" y="478" width="98" height="12" rx="6" fill="#3f584a"/>
+  <!-- playful organic botanical shape on right -->
+  <path d="M708 176 C810 176 864 260 848 354 C832 448 756 508 666 490 C576 472 552 384 574 294 C596 204 624 176 708 176 Z" fill="#f6f2e9" opacity="0.16"/>
+  <ellipse cx="708" cy="340" rx="88" ry="136" fill="#d9e4d7" transform="rotate(-18 708 340)"/>
+  <line x1="654" y1="220" x2="764" y2="458" stroke="#3f584a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="634" cy="404" r="28" fill="#f0c954"/>
+</svg>

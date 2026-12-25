@@ -1,0 +1,23 @@
+{
+  "pen": {
+    "width": 386,
+    "height": 390,
+    "nibTip": [
+      6.0,
+      383.0
+    ],
+    "angleFromVertical": 44.38,
+    "angleTipToButt": 44.23,
+    "angleFromHorizontal": -45.62
+  },
+  "bottle": {
+    "width": 276,
+    "height": 346,
+    "mouth": {
+      "cx": 137.0,
+      "cy": 81.0,
+      "rx": 47.0,
+      "ry": 16.0
+    }
+  }
+}
